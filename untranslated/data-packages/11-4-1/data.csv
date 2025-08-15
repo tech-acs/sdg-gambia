@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,BASE_PER,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2022,A,0,2017,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CUL_PBPV,270,None,CON_PPP_USD,2025-03-05T00:00:00,2022,,0.10649
+2022,A,0,2017,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,270,None,CON_PPP_USD,2025-03-05T00:00:00,2022,Partial data; Includes cultural heritage only,0.02272
+2022,A,0,2017,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,270,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2022,Partial data; Includes cultural heritage only;Does not include regional and local government,0.02272
+2022,A,0,2017,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PBPV,270,None,CON_PPP_USD,2025-03-05T00:00:00,2022,Partial data; Includes cultural heritage only;Does not include regional and local government,0.10649
+2022,A,0,2017,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PV,270,None,CON_PPP_USD,2025-03-05T00:00:00,2022,Partial data; Includes cultural heritage only,0.08377

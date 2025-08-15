@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2023,A,0,The individual has the possession of legal documents over the parcel or the right to sell or the right to bequeath the parcel,National Agricultural Sample Survey (2022-2023),SP_GNP_WNOWNS,270,None,PT,2025-03-21T00:00:00,2023,2.8
+2023,A,0,The individual has the possession of legal documents over the parcel or the right to sell or the right to bequeath the parcel,National Agricultural Sample Survey (2022-2023),SP_LGL_LNDAGSEC,270,None,PT,2025-03-21T00:00:00,2023,14.9
+2023,A,0,The individual has the possession of legal documents over the parcel or the right to sell or the right to bequeath the parcel,National Agricultural Sample Survey (2022-2023),SP_LGL_LNDAGSEC,270,F,PT,2025-03-21T00:00:00,2023,1.1
+2023,A,0,The individual has the possession of legal documents over the parcel or the right to sell or the right to bequeath the parcel,National Agricultural Sample Survey (2022-2023),SP_LGL_LNDAGSEC,270,M,PT,2025-03-21T00:00:00,2023,22.8

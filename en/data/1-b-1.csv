@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,This average does not include data for some sectors and can therefore not be directly compared with other countries.,The World Bank,SG_XPD_PR,270,Q1,PT,2025-03-28T00:00:00,2016,4.06531
+2016,A,0,This average does not include data for some sectors and can therefore not be directly compared with other countries.,The World Bank,SG_XPD_PR,270,Q1,PT,2025-03-28T00:00:00,2016,10.73243
+2016,A,0,,The World Bank,SG_XPD_PR_EDUC,270,Q1,PT,2025-03-27T00:00:00,2016,8.43124
+2016,A,0,,The World Bank,SG_XPD_PR_HLTH,270,Q1,PT,2025-03-27T00:00:00,2016,13.03363
+2015,A,0,,The World Bank,SG_XPD_PR_SOC,270,Q1,PT,2025-03-27T00:00:00,2015,4.06531

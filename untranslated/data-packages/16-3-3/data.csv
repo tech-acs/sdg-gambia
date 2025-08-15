@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,DISABILITY_STATUS,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2021,A,0,Population aged 15 years and above,The 2020-2021 Gambia SDGs Monitoring Survey,SP_DISP_RESOL,270,None,None,PT,2025-03-21T00:00:00,2021,46.36
+2021,A,0,Population aged 15 years and above,The 2020-2021 Gambia SDGs Monitoring Survey,SP_DISP_RESOL,270,None,PD,PT,2025-03-21T00:00:00,2021,1.17
+2021,A,0,Population aged 15 years and above,The 2020-2021 Gambia SDGs Monitoring Survey,SP_DISP_RESOL,270,None,PWD,PT,2025-03-21T00:00:00,2021,46.64
+2021,A,0,Population aged 15 years and above,The 2020-2021 Gambia SDGs Monitoring Survey,SP_DISP_RESOL,270,F,None,PT,2025-03-21T00:00:00,2021,41.92
+2021,A,0,Population aged 15 years and above,The 2020-2021 Gambia SDGs Monitoring Survey,SP_DISP_RESOL,270,M,None,PT,2025-03-21T00:00:00,2021,52.02

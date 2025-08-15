@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Gambia 2019-2020 Demographic and Health Survey,SH_FPL_MTMM,270,F,Y15T49,PT,2025-03-12T00:00:00,2019-2020,24.4
+2013,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Gambia 2019-2020 Demographic and Health Survey,SH_FPL_MTMM,270,F,Y15T49,PT,2025-03-12T00:00:00,2019-2020,26.7
+2018,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Gambia 2019-2020 Demographic and Health Survey,SH_FPL_MTMM,270,F,Y15T49,PT,2025-03-12T00:00:00,2019-2020,37.6
+2019,A,0,"Infecundity measured, in part, with question on current use of contraception instead of ever use of contraception.",Gambia 2019-2020 Demographic and Health Survey,SH_FPL_MTMM,270,F,Y15T49,PT,2025-03-12T00:00:00,2019-2020,41.1
